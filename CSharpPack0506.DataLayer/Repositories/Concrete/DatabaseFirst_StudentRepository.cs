@@ -9,12 +9,13 @@ namespace CSharpPack0506.DataLayer.Repositories.Concrete;
 /// <summary>
 /// پیاده سازی دسترسی به داده دانشجو روی SQL Server (ADO.NET).
 /// تمام Query ها اینجا قرار می گیرند و لایه Business دیگر هیچ SqlCommand ای نمی شناسد.
+/// DataBase First Approach -> Type Safe ! , Test , 
 /// </summary>
-public sealed class StudentRepository : IStudentRepository
+public sealed class DatabaseFirst_StudentRepository : IStudentRepository
 {
     private readonly DatabaseOptions _options;
 
-    public StudentRepository(DatabaseOptions options)
+    public DatabaseFirst_StudentRepository(DatabaseOptions options)
     {
         _options = options;
     }
@@ -23,6 +24,7 @@ public sealed class StudentRepository : IStudentRepository
 
     public bool Insert(Student student)
     {
+
         const string query = @"INSERT INTO dbo.Student
                     ([Name], LastName, MobileNumber, NationalCode, BirthDate, LastDocument)
                     VALUES

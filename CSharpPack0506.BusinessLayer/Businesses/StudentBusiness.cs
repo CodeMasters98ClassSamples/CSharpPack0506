@@ -14,6 +14,7 @@ namespace CSharpPack0506.BusinessLayer.Businesses;
 /// </summary>
 public class StudentBusiness : IStudentBusiness
 {
+    //Design Pattern
     private readonly IStudentRepository _studentRepository;
 
     // Dependency Injection از طریق Constructor (به جای new کردن دسترسی به داده داخل متدها)
@@ -27,7 +28,7 @@ public class StudentBusiness : IStudentBusiness
     {
         if (!IsValid(dto.name, dto.lastName, dto.mobile))
             return false;
-
+        //Lifecycle st
         Student st = new Student(
             name: dto.name.Trim(),
             lastName: dto.lastName.Trim(),

@@ -25,7 +25,7 @@ public static class BusinessLayerExtensions
 
         services.AddSingleton(databaseOptions);
 
-        services.AddScoped<IStudentRepository, StudentRepository>();
+        services.AddScoped<IStudentRepository, DatabaseFirst_StudentRepository>();
         services.AddScoped<ILoginRepository, LoginRepository>();
 
         services.AddScoped<IStudentBusiness, StudentBusiness>();

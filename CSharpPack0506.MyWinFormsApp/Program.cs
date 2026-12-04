@@ -67,6 +67,7 @@ internal static class Program
 
     private static DatabaseOptions CreateDatabaseOptions()
     {
+        //string? connectionString = "Data Source=.;Database=CSharpPack0506DB;Integrated Security=True;Persist Security Info=False;Pooling=False;MultipleActiveResultSets=False;Encrypt=True;TrustServerCertificate=True;Application Name=&quot;CSharpPack0506.MyWinFormsApp&quot;;Command Timeout=0";
         string? connectionString = ConfigurationManager.ConnectionStrings["CSharpPack0506DB"]?.ConnectionString;
 
         if (string.IsNullOrWhiteSpace(connectionString))

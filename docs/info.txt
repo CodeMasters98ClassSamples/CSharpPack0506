@@ -210,6 +210,7 @@ node js
 Project	
 	+ .exe
 	+ dll
+	+ config (تنظیمات)
 
 Programming Language
 	Type Conversion
@@ -254,7 +255,7 @@ AI
 
 Database
 	+ install -> service , ssms
-	+ Sql Server , DB2 , Oracel , Postgre , MongoDb , Quadrant , Redis , ...
+	+ Providers: Sql Server , DB2 , Oracel , Postgre , MongoDb , Quadrant , Redis , ...
 	+ Type
 		+ relational
 		+ grapgh
@@ -396,6 +397,21 @@ Delete
 
 + مدیریت داده -> CRUD -> Create , Read , update , delete
 
++ Design Pattern => الگو طراحی
+	=> DI => Dependency Injection
+	=> ReUsable code
+
+IOC => Inversion of control
+
+HLD => High Level Design
+
+Style 
+	-> 3 layer -> n layer - tier
+
+Framework ?
+ -> C#
+ -> .NET -> OS , Network , File , ..
+ -> ASP.Net -> Framework web -> HTTP -> web service , web application , ...
 Next Session:
 	- Compelete Project
 	- Checl architecture
@@ -407,3 +423,21 @@ Next Session:
 
 	+ Docker 
 	+ AI Agents
+
+	-> API -> Contract between 2 object
+
+ -> type ->  word / txt
+ -> Designer -> PSD , Vector , png , jpg
+ -> Developer -> dll , exe -> server -> compuetr -> 
+
+ EF -> ORM -> object-relational mapper -> package
+ c# -> OOP
+ sql server -> relational
+
+ class -> table
+ property -> column
+ type c# -> type db
+
+
+ Data Driven
+ Cpu Computation

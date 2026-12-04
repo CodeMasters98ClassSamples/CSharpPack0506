@@ -10,13 +10,14 @@ namespace CSharpPack0506.MyWinFormsApp.Forms
         // فرم فقط Interface منطق کسب و کار را می شناسد
         private readonly IStudentBusiness _studentBusiness;
 
+
+
         private Student? curretStudentForUpdate;
 
         public RegisterUserForm(IStudentBusiness studentBusiness)
         {
             InitializeComponent();
             _studentBusiness = studentBusiness;
-            var x = new StudentBusiness();
             //Show Data
             LoadStudents();
         }
