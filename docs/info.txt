@@ -444,6 +444,11 @@ Next Session:
  Cpu Computation
 
  https://github.com/Lili2606/projectTest
+ https://github.com/Lili2606/projectSession12
+
+ 1- Name Account github
+ 2- Project Account github name
+ 3- Readme project
 
  اگر اندازه فیلدها یا دیتاتایپ ها را به اندازه مناسب در نظر نگیریم
  چه مشکلاتی پیش می آید؟

@@ -51,10 +51,10 @@ namespace CSharpPack0506.MyWinFormsApp.Forms
                     throw new Exception();
                 }
 
-                bool isSuccess = _studentBusiness.RegisterByAdmin(dto);
-                if (!isSuccess)
+                (bool,string) result = _studentBusiness.RegisterByAdmin(dto);
+                if (!result.Item1)
                 {
-                    MessageBox.Show("اطلاعات وارد شده معتبر نمی باشد. لطفا نام، نام خانوادگی و شماره همراه را بررسی نمایید.");
+                    MessageBox.Show(result.Item2);
                     return;
                 }
 

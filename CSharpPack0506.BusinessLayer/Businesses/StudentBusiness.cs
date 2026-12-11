@@ -42,16 +42,15 @@ public class StudentBusiness : IStudentBusiness
     }
 
     // ثبت نام توسط ادمین
-    public bool RegisterByAdmin(RegisterStudentByAdminDto dto)
+    public (bool,string) RegisterByAdmin(RegisterStudentByAdminDto dto)
     {
         if (!IsValid(dto.name, dto.lastName, dto.mobile))
-            return false;
+            return (false,"اطلاعات وارد شده نامعتبر است.");
 
         if (dto.birthDate == DateTime.MinValue)
         {
             // Log -> File , Db , ...
-            Console.WriteLine("Error: تاریخ تولد نامعتبر است.");
-            return false;
+            return (false, "Error: تاریخ تولد نامعتبر است.");
         }
 
         Student st = new Student(
@@ -64,9 +63,15 @@ public class StudentBusiness : IStudentBusiness
         bool isSuccess = Execute(() => _studentRepository.Insert(st));
 
         if (isSuccess)
+        {
             NotifyManager();
-
-        return isSuccess;
+            return (true, "عملیات با موفقیت انجام شد.");
+        }
+        else
+        {
+            return (false, "عملیات در هنگام ثبت دیتابیس با مشکل مواجه شد.");
+        }
+            
     }
 
     public bool Update(UpdateStudentDto dto)
@@ -157,5 +162,10 @@ public class StudentBusiness : IStudentBusiness
             Console.WriteLine($"Error: {ex.Message}");
             return default!;
         }
+    }
+
+    public List<Student> GetByCondition(string name = null, string lastName = null, string mobileNumber = null)
+    {
+        throw new NotImplementedException();
     }
 }

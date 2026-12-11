@@ -12,7 +12,7 @@ public interface IStudentBusiness
 {
     bool Register(RegisterDto dto);
 
-    bool RegisterByAdmin(RegisterStudentByAdminDto dto);
+    (bool,string) RegisterByAdmin(RegisterStudentByAdminDto dto);
 
     bool Update(UpdateStudentDto dto);
 
