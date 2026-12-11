@@ -46,6 +46,11 @@ namespace CSharpPack0506.MyWinFormsApp.Forms
                     birthDate = birthDateTimePicker.Value,
                 };
 
+                if (dto.name.Length > 100)
+                {
+                    throw new Exception();
+                }
+
                 bool isSuccess = _studentBusiness.RegisterByAdmin(dto);
                 if (!isSuccess)
                 {
@@ -69,7 +74,22 @@ namespace CSharpPack0506.MyWinFormsApp.Forms
 
         private void searchUserButton_Click(object sender, EventArgs e)
         {
+            if (string.IsNullOrEmpty(firstNameTextBox.Text) && 
+                string.IsNullOrEmpty(lastNameTextBox.Text) && 
+                string.IsNullOrEmpty(mobileTextBox.Text))
+            {
+                MessageBox.Show("لطفا حداقل یکی از فیلدهای نام یا نام خانوادگی یا شماره همراه را پر نمایید.");
+                return;
+            }
 
+            List<Student> searchedStudents  = _studentBusiness.GetByCondition(name: firstNameTextBox.Text, lastName: lastNameTextBox.Text, mobileNumber: mobileTextBox.Text);
+            if (searchedStudents is null || searchedStudents.Count == 0)
+            {
+                MessageBox.Show("دانشجویی با این مشخصات یافت نشد.");
+                return;
+            }
+
+            userDataGridView.DataSource = searchedStudents;
         }
 
         private void userDataGridView_CellClick(object sender, DataGridViewCellEventArgs e)

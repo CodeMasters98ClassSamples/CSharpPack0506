@@ -24,5 +24,7 @@ public interface IStudentBusiness
 
     List<Student> GetStudents();
 
+    List<Student> GetByCondition(string name = null, string lastName = null, string mobileNumber = null);
+
     List<Student> LoadStudentMockData();
 }

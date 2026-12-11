@@ -4,6 +4,7 @@ using System.Text;
 
 namespace CSharpPack0506.DataLayer.Models;
 
+//abstarct
 //template
 public abstract class User
 {
@@ -22,7 +23,7 @@ public abstract class User
     //(access modifier)
     //public type    { get; set; }
     public int Id { get; set; }
-    public string Name { get; set; }
+    public string Name { get; set; } // min chars , max chars , nullable ?
     public string LastName { get; set; }
     public string MobileNumber { get; set; }
     public string NationalCode { get; set; }

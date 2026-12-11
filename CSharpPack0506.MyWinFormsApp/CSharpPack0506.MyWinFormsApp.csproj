@@ -13,7 +13,7 @@
       Composition Root برای ساخت فرم ها و تزریق وابستگی ها.
       نسخه با TargetFramework پروژه هماهنگ نگه داشته شده است.
     -->
-    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.0" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.15" />
   </ItemGroup>
 
   <ItemGroup>

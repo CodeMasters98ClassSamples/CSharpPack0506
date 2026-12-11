@@ -86,7 +86,7 @@ public sealed class DatabaseFirst_StudentRepository : IStudentRepository
         int rowsAffected = command.ExecuteNonQuery();
         return rowsAffected > 0;
     }
-
+     
     public Student? GetById(int id)
     {
         const string query = "SELECT * FROM dbo.Student WHERE Id = @Id";
@@ -110,6 +110,29 @@ public sealed class DatabaseFirst_StudentRepository : IStudentRepository
 
         using SqlConnection connection = CreateConnection();
         using SqlCommand command = new SqlCommand(query, connection);
+
+        connection.Open();
+        using SqlDataReader reader = command.ExecuteReader();
+
+        while (reader.Read())
+        {
+            students.Add(MapStudent(reader));
+        }
+
+        return students;
+    }
+
+    public List<Student> GetByCondition(string name = null, string lastName = null , string mobileNumber = null)
+    {
+        const string query = "SELECT * FROM DBO.Student\r\nWHERE ([Name] LIKE '%'+ @n +'%' OR LastName LIKE '%'+ @l +'%' OR MobileNumber LIKE '%'+ @m +'%') AND IsDeleted = 0\r\nORDER BY Id DESC";
+
+        List<Student> students = new List<Student>();
+
+        using SqlConnection connection = CreateConnection();
+        using SqlCommand command = new SqlCommand(query, connection);
+        command.Parameters.AddWithValue("@n", name);
+        command.Parameters.AddWithValue("@l", lastName);
+        command.Parameters.AddWithValue("@m", mobileNumber);
 
         connection.Open();
         using SqlDataReader reader = command.ExecuteReader();

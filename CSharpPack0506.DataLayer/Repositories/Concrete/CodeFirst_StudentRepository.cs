@@ -1,9 +1,6 @@
 ﻿using CSharpPack0506.DataLayer.DbContexts;
 using CSharpPack0506.DataLayer.Models;
 using CSharpPack0506.DataLayer.Repositories.Abstract;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace CSharpPack0506.DataLayer.Repositories.Concrete;
 
@@ -15,7 +12,9 @@ public class CodeFirst_StudentRepository : IStudentRepository
     public List<Student> GetAll()
     {
         using var db = new AppDbContext();
-        List<Student> students = db.Students.ToList();
+        //LINQ
+        // ORM -> 1- Transalte
+        List<Student> students = db.Students.ToList(); // select * from student
         return students;
     }
 
@@ -58,6 +57,16 @@ public class CodeFirst_StudentRepository : IStudentRepository
         student.IsDeleted = true;
         var result = db.SaveChanges();
         return result > 0;
+    }
+
+    public List<Student> GetByCondition(string name = null, string lastName = null, string mobileNumber = null)
+    {
+        using var db = new AppDbContext();
+        var students = db.Students
+            .Where(x => !x.IsDeleted && 
+            (name.Contains(x.Name) || lastName.Contains(x.LastName) || mobileNumber.Contains(x.MobileNumber)))
+            .ToList();
+        return students;
     }
 
     public bool Update(Student student)

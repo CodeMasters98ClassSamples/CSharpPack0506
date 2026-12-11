@@ -2,4 +2,29 @@
 net stop hns
 net start hns
 
+-- DATABASE FIRST
+-- Sql -> bool -> bit
+-- string name = "par";
+DECLARE @n NVARCHAR(100) = 'PAR'
+DECLARE @l NVARCHAR(100) = 'DAR'
+DECLARE @m NVARCHAR(100) = '0912'
 
+SELECT * FROM DBO.Student
+WHERE ([Name] LIKE '%'+ @n +'%' OR LastName LIKE '%'+ @l +'%' OR MobileNumber LIKE '%'+ @m +'%') AND IsDeleted = 0
+ORDER BY Id DESC
+
+--List<Student> students = db.Students
+--    .Where(x => !x.IsDeleted && 
+--    (name.Contains(x.Name) || lastName.Contains(x.LastName) || mobileNumber.Contains(x.MobileNumber)))
+--    .ToList();
+
+--SELECT * FROM DBO.Student
+--WHERE ([Name] LIKE '%'+ @n +'%' OR LastName LIKE '%'+ @l +'%' OR MobileNumber LIKE '%'+ @m +'%')
+--ORDER BY Id DESC
+
+
+------------
+Sql Server (Database)
+Network plus
+AI Tools
+Software ?
