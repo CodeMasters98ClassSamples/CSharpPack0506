@@ -8,6 +8,10 @@ namespace CSharpPack0506.DataLayer.Models;
 //template
 public abstract class User
 {
+    public User()
+    {
+
+    }
     public User(string name, string lastName, string mobile, string nationalCode)
     {
         //if (string.IsNullOrEmpty(mobile) || string.IsNullOrEmpty(name) || string.IsNullOrEmpty(lastName) || string.IsNullOrEmpty(nationalCode))

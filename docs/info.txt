@@ -487,3 +487,104 @@ Tuple in C#
 Record
 What is Func & Action
 
+Refactor -> source
+1 -> feature
+2 -> Code before AI | Code after AI
+3 -> Tools
++ Update database by EF -> Add-migration , update-database
++ Id -> int , long , guid , uuid
+
+Domain Expert => Description => Analys => Imp
+Estimation => تخمین => 2 هفته
+
+JIRA
+Scrum
+XP
+Waterfal
+
+System => HLD (High level design) | LLD (Low Level Design)
+
+route user
+service => Web Service | class service | ...
+C# -> .NET Framework -> .NET 10
+Architecture -> 3 Layer (DLL or Exe Project) -> Simple -> 
+Business Domain -> Learning system -> OOP | OOD -> Entity Recognize -> Entity -> Property and method
+Output Project -> Web Service , Windows Form , Web Application , Mobile Applicaion
+GUI -> Role :admin => Features
+Applicion -> Lifecycle -> start | stop => Database => Code First | Database First
+
+
+سرعت بالاتر کد بزنم == موفقیت بیشتر سازمان
+
+
+
+
+ToDo Task:
+ChatGPT
+DeepSeek
+Claude
+Gemini
+GitHub Copilot
+Cursor
+Windsurf
+Antigravity
+Claude Code
+OpenAI Codex
+Replit
+Lovable
+Figma Make
+Bolt
+v0
+n8n
+Dify
+Langflow
+موضوعات تکمیلی:
+AI IDEs
+AI Coding Assistants
+Agentic Coding Tools
+IDE vs CLI-Based AI Tools
+Tool Selection
+Tool Comparison
+Tool Limitations
+
+
+Path 1
+Visual Studio Code -> install
+Cline extension -> install
+Cline Setting 
+	-> DeepSeek Model -> Api Key Generate -> Connect
+	-> 9router -> Combo Models -> Key -> Connect
+-----------------------------------------------
+Path 2
+Visual Studio Code -> install
+Github Copilet Chat -> install extension
+Github -> Purchase account github copilet
+-----------------------------------------------
+Path 3
+Visual Studio Code -> install
+Kilo Extension -> installation extension
+	-> DeepSeek Model -> Api Key Generate -> Connect
+	-> 9router -> Combo Models -> Key -> Connect
+-----------------------------------------------
+Path 4
+Visual Studio -> install
+Github Copilet Chat
+Connect to github Account
+Github -> Purchase account github copilet
+-----------------------------------------------
+Path 5
+Install and purchase ZCode -> GLM 
+Code or edit in visual studio code
+-----------------------------------------------
+Path 6
+Install and purchase Cloud
+Code or edit in visual studio code
+-----------------------------------------------
+Path 7
+Install and purchase Cursor
+-----------------------------------------------
+
+Network+
+Security+
+Devops
+DevSecOps

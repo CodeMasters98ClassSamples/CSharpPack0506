@@ -29,7 +29,7 @@ namespace CSharpPack0506.MyConsole
             ShowStudents(studentBusiness);
 
             // نمونه ثبت نام (اعتبارسنجی داخل لایه Business انجام می شود)
-            bool isRegistered = studentBusiness.RegisterByAdmin(new RegisterStudentByAdminDto
+            var result = studentBusiness.RegisterByAdmin(new RegisterStudentByAdminDto
             {
                 name = "پرهام",
                 lastName = "درویشی",
@@ -37,10 +37,6 @@ namespace CSharpPack0506.MyConsole
                 nationalCode = "0020500000",
                 birthDate = DateTime.Now.AddYears(-50),
             });
-
-            Console.WriteLine(isRegistered
-                ? "ثبت نام با موفقیت انجام شد."
-                : "ثبت نام انجام نشد. لطفا اطلاعات را بررسی نمایید.");
 
             ShowStudents(studentBusiness);
         }
