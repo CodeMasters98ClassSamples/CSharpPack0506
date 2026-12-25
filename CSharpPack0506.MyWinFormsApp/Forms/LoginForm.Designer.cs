@@ -54,7 +54,7 @@
             // loginButton
             // 
             loginButton.BackColor = SystemColors.ActiveCaption;
-            loginButton.Location = new Point(12, 161);
+            loginButton.Location = new Point(12, 162);
             loginButton.Name = "loginButton";
             loginButton.Size = new Size(336, 59);
             loginButton.TabIndex = 2;

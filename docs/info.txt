@@ -588,3 +588,23 @@ Network+
 Security+
 Devops
 DevSecOps
+
+AI Driven Development
+ChatGpt -> Chat | API | Codex
+Software -> Mono | Distibute
+
+Functional Language !
+
+Method
+	-> Developer -> Login()
+	-> Machine -> login
+-----------------------------------------------
+System Design | Architecture | Develop | Data
+
+Academic | Tech
+
+برای شرکت ایرانی دولتی 
+برای شرکت های ایرانی خصوصی
+برای خارج از کشور
+
+

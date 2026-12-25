@@ -4,10 +4,10 @@
     <File Path="docs/info.txt" />
     <File Path="docs/Student.cs" />
     <File Path="docs/ARCHITECTURE.md" />
+    <File Path="links.tx" />
   </Folder>
   <Folder Name="/src/" />
   <Folder Name="/src/DataLayer/">
-    <Project Path="CSharpPack0506.DataLayer/CSharpPack0506.DataLayer.csproj" Id="435574de-a800-4512-8548-3c04f2248c5d" />
     <Folder Name="/src/DataLayer/database/">
       <Folder Name="/src/DataLayer/database/scripts/">
         <File Path="CSharpPack0506.DataLayer/Database/scripts/data.sql" />
@@ -20,6 +20,7 @@
         <File Path="CSharpPack0506.DataLayer/Database/tables/Term.sql" />
       </Folder>
     </Folder>
+    <Project Path="CSharpPack0506.DataLayer/CSharpPack0506.DataLayer.csproj" Id="435574de-a800-4512-8548-3c04f2248c5d" />
   </Folder>
   <Folder Name="/src/BusinessLayer/">
     <Project Path="CSharpPack0506.BusinessLayer/CSharpPack0506.BusinessLayer.csproj" Id="1f5c073b-256a-42f8-b38b-292e3478e3a9" />

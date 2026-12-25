@@ -25,6 +25,9 @@ namespace CSharpPack0506.MyWinFormsApp
             string username = userNameTextBox.Text;
             string password = passwordTextBox.Text;
 
+            //Technical debt
+            //Fix -> Plain Text Password | IP Check 
+            // Refactore
             LoginResultDto result = _authBusiness.Login(username, password);
 
             if (result.Success)
